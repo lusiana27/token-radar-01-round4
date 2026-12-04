@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAUNCH RADAR — Pre-Token Token Radar</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="mast">
+  <div class="mast-l">
+    <h1>LAUNCH RADAR <span class="sub">— the pre-token radar</span></h1>
+    <p class="tag">Every value term fitted from the snapshot &amp; tested held-out twice · traded tokens as anchors · costed farm timelines</p>
+  </div>
+  <div class="mast-r" id="snapLine">—</div>
+</header>
+
+<section class="kpis" id="kpis"></section>
+
+<section class="panel" id="modelPanel">
+  <h2>1 · THE FITTED MODEL — value from the snapshot's own figures</h2>
+  <p class="formula" id="formula">—</p>
+  <div class="cols">
+    <div>
+      <h3>Fitted coefficients (OLS, log10 mcap)</h3>
+      <table class="mini" id="coefTable"></table>
+      <p class="note" id="modelNote">—</p>
+    </div>
+    <div>
+      <h3>Out-of-sample validation — honest numbers</h3>
+      <table class="mini" id="validTable"></table>
+      <p class="note">Median error = typical miss vs the real market cap. “Within 2x” = share of held-out anchors whose fitted value lands within a factor of 2 of the real one. The noise control predicts every anchor as the median anchor mcap.</p>
+    </div>
+  </div>
+  <h3>Anchor calibration — where the model is right, and where it misses</h3>
+  <div class="cols">
+    <div><h4>Closest fits (4)</h4><table class="mini" id="bestTable"></table></div>
+    <div><h4>Worst misses — integrity strip (3)</h4><table class="mini" id="worstTable"></table>
+    <p class="note" id="zeroNote">—</p></div>
+  </div>
+</section>
+
+<section class="panel" id="boardPanel">
+  <h2>2 · THE BOARD — <span id="boardCount">200</span> pre-token protocols, ranked by implied value</h2>
+  <p class="note">Implied value = fitted market cap × token odds. Token odds = how often protocols in the same category already record a traded token (shrunk toward the global rate). “Records no token” means the snapshot carries no token for it — never that it has none. Click a row for its detail and farm plan.</p>
+  <div class="controls">
+    <input id="q" type="text" placeholder="Filter by name, slug or category…" autocomplete="off">
+    <select id="catSel"><option value="">All categories</option></select>
+    <select id="laneSel"><option value="">All lanes</option><option value="watchlist">Watchlist only</option><option value="radar">Radar only</option></select>
+    <button id="resetBtn" type="button">Reset</button>
+    <span class="count" id="rowCount">—</span>
+  </div>
+  <table class="board" id="boardTable">
+    <thead><tr>
+      <th data-k="rank">#</th><th data-k="name">Protocol</th><th data-k="cat">Category</th>
+      <th data-k="tvl">TVL</th><th data-k="chg">7d</th><th data-k="age">Age</th>
+      <th data-k="fit">Fitted mcap</th><th data-k="odds">Odds</th><th data-k="iv">Implied value</th>
+      <th data-k="farm">Farm $ / days</th><th>Lane</th>
+    </tr></thead>
+    <tbody id="boardBody"></tbody>
+  </table>
+</section>
+
+<section class="panel" id="detailPanel" hidden>
+  <h2>3 · PROTOCOL DETAIL — <span id="detailName">—</span></h2>
+  <div id="detailBody"></div>
+</section>
+
+<footer class="foot">
+  <h2>Method &amp; limits — read before you farm</h2>
+  <p id="methodText">—</p>
+  <p class="fine">Radar built from the sealed snapshot only. No network, no prices beyond the snapshot, no prediction of whether or when a token is issued. Implied value is this entry's own claim. Farm costs are gas + bridge estimates at snapshot time; real costs move. Referral code j11vkafs.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
