@@ -1,7 +1,8 @@
 # LAUNCH RADAR — Pre-Token Token Radar (round 4)
 
-[![Rank](https://make.fun/badge/token-radar-01-round4/rank.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01-round4)
-[![Reward](https://make.fun/badge/token-radar-01-round4/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01-round4)
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/lusiana27/token-radar-01-round4/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/lusiana27/token-radar-01-round4/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 A pre-token launch radar: 200 protocols ranked by an implied launch value
 that is **fitted from the snapshot itself** and **tested held-out twice**.
